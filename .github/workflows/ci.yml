@@ -183,7 +183,8 @@ jobs:
           node-version: 24
       # --ignore-scripts refuses lifecycle scripts from the dependency
       # graph; the SDK's toolchain (typescript, @types/node) needs none.
-      - run: pnpm install --ignore-scripts --no-frozen-lockfile
+      # --frozen-lockfile installs exactly the versions pinned in pnpm-lock.yaml.
+      - run: pnpm install --ignore-scripts --frozen-lockfile
       - run: pnpm build
       - run: pnpm test
 

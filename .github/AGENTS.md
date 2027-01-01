@@ -16,7 +16,7 @@ CI is [workflows/ci.yml](workflows/ci.yml). Supply-chain policy is
   `cargo test --workspace --locked`,
   `cargo build --locked --bin wavecode`, then the e2e smoke
   (`--version`, `mcp serve` initialize, `plugin list`).
-- `sdk`, from `sdk/typescript`: `pnpm install --no-frozen-lockfile`,
+- `sdk`, from `sdk/typescript`: `pnpm install --ignore-scripts --frozen-lockfile`,
   `pnpm build`, `pnpm test`. Do not set `WAVECODE_SDK_LIVE`.
 
 ## Changes
